@@ -1,0 +1,14 @@
+packages:
+  - 'client'
+  - 'server'
+
+onlyBuiltDependencies:
+  - '@tailwindcss/oxide'
+  - bcrypt
+  - esbuild
+
+allowBuilds:
+  '@tailwindcss/oxide': true
+  bcrypt: true
+  esbuild: true
+  mongodb-memory-server: true
